@@ -1,0 +1,23 @@
+{
+  "skill_name": "meeting-summary",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "아래 회의 녹취록을 정리해줘. 파일은 C:\\Users\\캠페인사업부\\.claude\\skills\\meeting-summary-workspace\\sample-youth-support.txt 야.\n\n요약본, 핵심 결정사항, 우리 단체에 적용할 점 세 가지로 정리하고 워드 파일로 저장해줘.",
+      "expected_output": "세 섹션(요약본, 핵심 결정사항, 우리 단체에 적용할 점)으로 구성된 .docx 파일이 생성됨. 각 섹션은 불릿 3~5개, 한국어, 간결체. '적용할 점'은 벤치마킹과 실행 가능한 것으로 분리됨.",
+      "files": ["C:\\Users\\캠페인사업부\\.claude\\skills\\meeting-summary-workspace\\sample-youth-support.txt"]
+    },
+    {
+      "id": 2,
+      "prompt": "영국 방문 인터뷰 녹취록 파일이 있어. C:\\Users\\캠페인사업부\\.claude\\skills\\meeting-summary-workspace\\sample-env-innovation.txt 이걸 회의록 요약으로 정리해서 워드로 저장해줘.",
+      "expected_output": "세 섹션으로 구성된 .docx 파일 생성. GreenRoots 관련 내용이 정확히 반영됨. 벤치마킹 포인트와 실행 가능한 것이 구분되어 있음.",
+      "files": ["C:\\Users\\캠페인사업부\\.claude\\skills\\meeting-summary-workspace\\sample-env-innovation.txt"]
+    },
+    {
+      "id": 3,
+      "prompt": "방문 기관 메모가 짧게 남아있어. 이걸 요약 정리해줘.\n\n파일: C:\\Users\\캠페인사업부\\.claude\\skills\\meeting-summary-workspace\\sample-sparse-notes.txt\n\n워드로 저장해줘.",
+      "expected_output": "내용이 부족하더라도 세 섹션을 최대한 구성하여 .docx 파일 저장. 정보가 부족한 항목은 '확인 필요' 또는 파악된 내용만 기재. 추측성 내용은 추가하지 않음.",
+      "files": ["C:\\Users\\캠페인사업부\\.claude\\skills\\meeting-summary-workspace\\sample-sparse-notes.txt"]
+    }
+  ]
+}
